@@ -19,8 +19,12 @@ on:
     tags:
       - 'marketring-v[0-9]+.[0-9]+.[0-9]+*'
 
+  # Build check for pull requests. The package, publish and release jobs only run for tags and manual runs.
+  pull_request:
+    branches: [main]
+
 env:
-  DOTNET_VERSION: '8.0.x'
+  DOTNET_VERSION: '10.0.x'
   PACKAGE_OUTPUT_DIRECTORY: ${{ github.workspace }}/output
   NUGET_SOURCE_URL: 'https://nuget.pkg.github.com/1-800-Battery/index.json'
   PACKAGE_ID: 'Marketring.BigCommerce'
@@ -209,7 +213,7 @@ jobs:
         ### Package Details
         - **Package ID**: ${{ needs.package.outputs.package-name }}
         - **Version**: ${VERSION}
-        - **Framework**: .NET 8.0
+        - **Framework**: .NET 8.0 and .NET 10.0
         
         ### Installation
         \`\`\`bash
