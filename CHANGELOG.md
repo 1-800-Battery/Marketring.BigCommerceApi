@@ -3,7 +3,7 @@
 ## 1.4.0
 
 - Build the package for both `net8.0` and `net10.0`. No API changes. Consumers on .NET 8 keep working, and consumers on .NET 10 get a matching build.
-- The `System.Text.Json` package reference now applies to `net8.0` only, because .NET 10 includes it in the shared framework.
+- Remove the `System.Text.Json` package reference. Both target frameworks already include it, and the .NET 10 SDK rejects the redundant reference.
 - The SDK pin moves to `10.0.100`. The test project targets `net10.0`.
 
 ## 1.3.0
