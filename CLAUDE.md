@@ -4,14 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is Marketring.BigCommerceApi (formerly Fusionary.BigCommerceApi) - a .NET 8.0 library that provides a fluent, strongly-typed interface for the BigCommerce REST API. The library supports catalog operations (products, brands, categories), management operations (customers, orders, price lists), **Cart API operations**, and storefront GraphQL integration.
-
-## Important Git Commit Rules
-
-**NEVER include Claude as a co-author in git commits**. This means:
-- Do NOT add "Co-Authored-By: Claude <noreply@anthropic.com>" to any commit messages
-- Do NOT add any Claude-related authorship or attribution in commits
-- Commits should only reflect the actual human contributors
+This is Marketring.BigCommerceApi (formerly Fusionary.BigCommerceApi) - a .NET library (built for .NET 8.0 and .NET 10.0) that provides a fluent, strongly-typed interface for the BigCommerce REST API. The library supports catalog operations (products, brands, categories), management operations (customers, orders, price lists), **Cart API operations**, and storefront GraphQL integration.
 
 ## Development Commands
 
